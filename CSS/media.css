@@ -1,0 +1,29 @@
+/* @media (max-width: 1366px) {} */ /* noutbook */ 
+/* @media (max-width: 1320px) {} */ /* noutbook */
+/* @media (max-width: 1440px) {} */ /* noutbook */ 
+/* @media (max-width: 1290px) {} */ /* noutbook */
+@media (max-width: 1140px) {           /* noutbook */
+    .nav__card-link {
+        margin-left: 10px;
+    }
+    .nav__iconka {
+        margin-right: 10px;
+    }
+    
+    .phone__card {
+        max-width: 245px;
+        width: 100%;
+    }
+} 
+@media (max-width: 1024px) {} /* ipad */
+@media (max-width: 1992px) {} /* ipad */
+@media (max-width: 768px) {} /* ipad */
+@media (max-width: 736px) {} /* phone */
+@media (max-width: 684px) {} /* phone */
+@media (max-width: 667px) {} /* phone */
+@media (max-width: 576px) {} /* phone */
+@media (max-width: 414px) {} /* phone */
+@media (max-width: 412px) {} /* phone */
+@media (max-width: 375px) {} /* phone */
+@media (max-width: 360px) {} /* phone */
+@media (max-width: 320px) {} /* phone */
